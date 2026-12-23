@@ -129,7 +129,3 @@ frontend/                     React app
 
 - This is a development setup, not ready for public hosting. Data is stored in JSON files, and the podcast API does not check who is logged in.
 - On free API plans, Google may use what you upload to improve its products. Don't upload confidential PDFs.
-
-## Credits
-
-PodYap is based on the Claude Yap project.
